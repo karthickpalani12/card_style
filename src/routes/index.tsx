@@ -28,8 +28,8 @@ function Index() {
               <span className="h-1.5 w-1.5 rounded-full bg-brand" /> New season — up to 30% off
             </span>
             <h1 className="mt-5 font-display text-5xl font-semibold leading-[1.05] md:text-7xl">
-              Quietly bold...<br />
-              <span className="text-brand">Effortlessly</span> you...
+              Quietly bolds.<br />
+              <span className="text-brand">Effortlessly</span> yous.
             </h1>
             <p className="mt-5 max-w-md text-base text-muted-foreground md:text-lg">
               Discover the AW26 edit — considered pieces designed to layer, last, and lift the everyday.
